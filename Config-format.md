@@ -8,7 +8,7 @@ Part|Description
 *time*|Time the event should happen, from start of wanemrun.py
 *interface*|The interface on which the settings should be applied, WANem works on outgoing traffic by default
 *subconfig*|*Optional* Subconfig number in multipart config, starts from 1 (default=1)
-*parameter=value*|Parameter to set see __Link to parameter list insert here__
+*parameter=value*|Parameter to set see [Parameter List](https://github.com/johnniehay/WANem-controller/wiki/Parameter-list)
 *;parameter=value*|More parameters can be added separated with a semicolon(;)
 ###OR
 
