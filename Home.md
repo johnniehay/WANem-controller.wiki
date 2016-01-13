@@ -18,6 +18,7 @@ Usage:
 
 >python wanemrun.py serverhostname|serverip inputcsv
 
-Configuration: 
+Configuration: [Config format](http://github.com/johnniehay/WANem-controller/wiki/Config-format)
 >	time interface [subconfig] parameter=value[;parameter=value]
+
 see sample .conf files
